@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Wpedantic CMakeFiles/figures.dir/main.cpp.o -o figures  libfigure_lib.a 
